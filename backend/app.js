@@ -42,6 +42,14 @@ app.get('/api/health', (_req, res) => {
   });
 });
 
+app.get('/', (_req, res) => {
+  res.json({
+    success: true,
+    service: 'ACE SOLUTION API',
+    status: 'online',
+  });
+});
+
 // ---------------------------
 // Routes
 // ---------------------------
