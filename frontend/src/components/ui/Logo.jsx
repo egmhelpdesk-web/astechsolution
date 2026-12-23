@@ -1,7 +1,7 @@
 
 import { Link } from 'react-router-dom';
 import { cx } from '../../utils/helpers';
-import logo from './logo.png';
+import logo from './Logo.png';
 
 /**
  * AS Tech Solution Logo
